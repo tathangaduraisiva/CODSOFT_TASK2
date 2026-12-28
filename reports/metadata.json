@@ -1,0 +1,21 @@
+{
+  "best": "random_forest",
+  "data": [
+    {
+      "file": "fraudTrain.csv",
+      "rows_used": 861232,
+      "stopped_at_corruption": true,
+      "rows_removed": 0
+    },
+    {
+      "file": "fraudTest.csv",
+      "rows_used": 555719,
+      "stopped_at_corruption": false,
+      "rows_removed": 0
+    }
+  ],
+  "fit_rows": 688985,
+  "val_rows": 172247,
+  "train_fraud": 4908,
+  "test_fraud": 2145
+}
